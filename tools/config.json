@@ -1,0 +1,33 @@
+{
+ "n": 4666,
+ "name": "Bench Tools Organizer",
+ "function": "bench tools organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd670",
+ "layout": "orbit",
+ "port": 46660,
+ "defaults": [
+  22.0,
+  5.5,
+  2.0,
+  9.0
+ ],
+ "result": [
+  16.5,
+  1.83,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (bench setups)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 92 V52 M92 92 V52 M18 52 h84 M18 92 h84\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M44 52 V34 M44 34 h18 M76 52 V28\" stroke=\"#ffd670\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"76\" cy=\"24\" r=\"6\" fill=\"#ffd670\"/></svg>"
+}
